@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.6-rc.1](https://github.com/agrc/plss-review/compare/v1.1.5...v1.1.6-rc.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* increase upload limit from 5MB to 10MB ([8100804](https://github.com/agrc/plss-review/commit/810080451cbd8d3678666b0f89a6f28872e5bcaf))
+
 ## [1.1.5](https://github.com/agrc/plss-review/compare/v1.1.4...v1.1.5) (2026-11-04)
 
 
